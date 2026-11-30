@@ -1,7 +1,6 @@
 //@ts-check
 
 /**
- *
  * @param {any[]} a
  * @returns {number}
  */
